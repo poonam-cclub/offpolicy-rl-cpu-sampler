@@ -1,0 +1,17 @@
+{
+  "mode": "shared",
+  "model": "/Users/poonam/models/llama32-1b-Q4_K_M.gguf",
+  "n_tasks": 10,
+  "G": 8,
+  "rollouts": 80,
+  "wall_s": 121.97324458408356,
+  "rollouts_per_hour": 2361.1735588575257,
+  "prefill_tokens_per_task": 77.7,
+  "prefill_tok_per_s": 104.14977364836349,
+  "decode_tok_per_s": 61.8578146764781,
+  "decode_tokens": 6803,
+  "prefix_reused_tasks": 9,
+  "peak_rss_mb": 1175.40625,
+  "threads": 4,
+  "flash_attn": false
+}
