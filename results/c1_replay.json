@@ -1,0 +1,8 @@
+{
+  "check": "C1 replay",
+  "tokens": 896,
+  "max_abs_diff": 0.0,
+  "tokens_over_1e-3": 0,
+  "completions_all_within_1e-3": 16,
+  "PASS": true
+}

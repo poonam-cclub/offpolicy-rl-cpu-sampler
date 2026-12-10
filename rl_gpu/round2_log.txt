@@ -1,0 +1,184 @@
+nohup: ignoring input
+212 tasks -> /home/poonam/rl_gpu/data/r1.jsonl
+k histogram: {0: 101, 1: 10, 2: 9, 3: 15, 4: 15, 5: 13, 6: 11, 7: 12, 8: 26}
+zero-variance fraction (k=0 or k=8): 59.9%
+mean reward: 0.328
+  tier 1: 40 tasks, pass rate 0.912
+  tier 2: 50 tasks, pass rate 0.417
+  tier 3: 60 tasks, pass rate 0.115
+  tier 4: 62 tasks, pass rate 0.085
+tasks: 212   with contrast: 85   no contrast (k=0 or k=G): 127
+pairs written: 116 -> /home/poonam/rl_gpu/data/pairs_r1.jsonl   (dropped for length mismatch: 40)
+
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 12512.12it/s]
+3392 completions from ['data/r1.jsonl', 'data/r0.jsonl']
+[W1210 13:23:21.308918493 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5081399296 bytes (free: 3395616768, total: 50928943104).
+[W1210 13:23:25.210124440 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5123342336 bytes (free: 1757741056, total: 50928943104).
+[W1210 13:23:29.168393180 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5156896768 bytes (free: 1455751168, total: 50928943104).
+[W1210 13:23:34.013653199 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5188354048 bytes (free: 1199898624, total: 50928943104).
+[W1210 13:23:38.027003383 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5221908480 bytes (free: 935657472, total: 50928943104).
+[W1210 13:23:44.782728964 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5253365760 bytes (free: 667222016, total: 50928943104).
+[W1210 13:23:50.611971733 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5286920192 bytes (free: 415563776, total: 50928943104).
+[W1210 13:23:55.601486483 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5320474624 bytes (free: 147128320, total: 50928943104).
+[W1210 13:24:00.574042929 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5345640448 bytes (free: 5224333312, total: 50928943104).
+[W1210 13:24:04.334578041 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5368709120 bytes (free: 5058658304, total: 50928943104).
+[W1210 13:24:09.078933290 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5393874944 bytes (free: 4886691840, total: 50928943104).
+[W1210 13:24:13.005673813 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5419040768 bytes (free: 4710531072, total: 50928943104).
+[W1210 13:24:18.756963447 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5444206592 bytes (free: 4534370304, total: 50928943104).
+[W1210 13:24:21.043390350 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5467275264 bytes (free: 4368695296, total: 50928943104).
+[W1210 13:24:26.020728939 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5492441088 bytes (free: 4196728832, total: 50928943104).
+[W1210 13:24:31.020354783 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5517606912 bytes (free: 4020568064, total: 50928943104).
+[W1210 13:24:36.144063529 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5540675584 bytes (free: 3846504448, total: 50928943104).
+[W1210 13:24:40.433457591 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5565841408 bytes (free: 3682926592, total: 50928943104).
+[W1210 13:24:45.586009181 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5591007232 bytes (free: 3506765824, total: 50928943104).
+[W1210 13:24:50.770069564 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5616173056 bytes (free: 3330605056, total: 50928943104).
+[W1210 13:24:55.943636053 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5639241728 bytes (free: 3156541440, total: 50928943104).
+[W1210 13:25:00.118239922 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5664407552 bytes (free: 2992963584, total: 50928943104).
+[W1210 13:25:05.439931422 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5689573376 bytes (free: 2816802816, total: 50928943104).
+[W1210 13:25:10.687693824 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5714739200 bytes (free: 2640642048, total: 50928943104).
+[W1210 13:25:13.084491395 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5737807872 bytes (free: 2466578432, total: 50928943104).
+[W1210 13:25:17.413632480 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5762973696 bytes (free: 2303000576, total: 50928943104).
+[W1210 13:25:22.797103570 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5788139520 bytes (free: 2126839808, total: 50928943104).
+[W1210 13:25:26.212257227 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5813305344 bytes (free: 1950679040, total: 50928943104).
+[W1210 13:25:30.669421219 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5836374016 bytes (free: 1780809728, total: 50928943104).
+[W1210 13:25:33.153934980 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5861539840 bytes (free: 1613037568, total: 50928943104).
+[W1210 13:25:38.630534116 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5895094272 bytes (free: 1411710976, total: 50928943104).
+[W1210 13:25:41.096608383 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5920260096 bytes (free: 1201995776, total: 50928943104).
+[W1210 13:25:45.626171477 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5951717376 bytes (free: 994377728, total: 50928943104).
+[W1210 13:25:49.164350572 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5985271808 bytes (free: 763691008, total: 50928943104).
+[W1210 13:25:53.730038515 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6018826240 bytes (free: 562364416, total: 50928943104).
+[W1210 13:25:56.306453129 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6050283520 bytes (free: 337969152, total: 50928943104).
+[W1210 13:26:00.909789199 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6075449344 bytes (free: 115671040, total: 50928943104).
+[W1210 13:26:04.512201260 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6109003776 bytes (free: 6023348224, total: 50928943104).
+[W1210 13:26:08.407315771 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6148849664 bytes (free: 5830410240, total: 50928943104).
+[W1210 13:26:12.314549326 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6182404096 bytes (free: 5599723520, total: 50928943104).
+[W1210 13:26:16.267478756 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6213861376 bytes (free: 5381619712, total: 50928943104).
+[W1210 13:26:20.865349009 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6255804416 bytes (free: 5159321600, total: 50928943104).
+[W1210 13:26:24.730416529 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6304038912 bytes (free: 4907663360, total: 50928943104).
+[W1210 13:26:28.645218585 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6354370560 bytes (free: 4618256384, total: 50928943104).
+[W1210 13:26:32.585960074 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6410993664 bytes (free: 4282712064, total: 50928943104).
+[W1210 13:26:36.560076750 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6469713920 bytes (free: 3942973440, total: 50928943104).
+[W1210 13:26:40.550775317 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6509559808 bytes (free: 3628400640, total: 50928943104).
+[W1210 13:26:44.566811209 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6585057280 bytes (free: 3334799360, total: 50928943104).
+[W1210 13:26:48.624363940 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6666846208 bytes (free: 2823094272, total: 50928943104).
+[W1210 13:26:52.749717319 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6796869632 bytes (free: 2282029056, total: 50928943104).
+[W1210 13:26:56.990113819 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 6962544640 bytes (free: 1480916992, total: 50928943104).
+[W1210 13:27:00.285717870 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 7216300032 bytes (free: 277151744, total: 50928943104).
+[W1210 13:27:04.511654352 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 7545552896 bytes (free: 5903810560, total: 50928943104).
+[W1210 13:27:07.552890766 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 7988051968 bytes (free: 4079288320, total: 50928943104).
+[W1210 13:27:10.075610641 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 8027897856 bytes (free: 2774859776, total: 50928943104).
+[W1210 13:27:14.478683107 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 8078229504 bytes (free: 2644836352, total: 50928943104).
+saved 3392 completions to data/prepass_r2.pt
+log(pi_old/mu): mean=-0.1673 std=1.1617 |mean|=0.2908  frac(>log 2)=0.0179
+elapsed 242.7s
+>>> prepass2 finished: 5 min, exit=0
+event=data n_pairs=206 n_completions_used=412
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 10073.67it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+event=ref_done minutes=0.3457
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 802.78it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 881.13it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1065.46it/s]
+event=step epoch=0 step=1 grad_norm=10.31 minutes=0.4268 loss=0.7099 margin=-0.03271 accuracy=0.25 chosen_reward=0.0007891 rejected_reward=0.0335
+event=step epoch=0 step=2 grad_norm=8.496 minutes=0.4521 loss=0.6461 margin=0.09755 accuracy=0.875 chosen_reward=0.007387 rejected_reward=-0.09016
+event=step epoch=0 step=3 grad_norm=9.654 minutes=0.4783 loss=0.6138 margin=0.1756 accuracy=0.625 chosen_reward=-0.06087 rejected_reward=-0.2364
+event=step epoch=0 step=4 grad_norm=9.392 minutes=0.5043 loss=0.5813 margin=0.2555 accuracy=1 chosen_reward=-0.05643 rejected_reward=-0.3119
+event=step epoch=0 step=5 grad_norm=8.561 minutes=0.5282 loss=0.5613 margin=0.3037 accuracy=0.75 chosen_reward=-0.06664 rejected_reward=-0.3704
+event=step epoch=0 step=6 grad_norm=10.15 minutes=0.5579 loss=0.5648 margin=0.3007 accuracy=0.875 chosen_reward=-0.1019 rejected_reward=-0.4026
+event=step epoch=0 step=7 grad_norm=8.651 minutes=0.5858 loss=0.4581 margin=0.6767 accuracy=0.875 chosen_reward=-0.2269 rejected_reward=-0.9036
+event=step epoch=0 step=8 grad_norm=11.16 minutes=0.611 loss=0.5969 margin=0.2786 accuracy=0.75 chosen_reward=-0.4721 rejected_reward=-0.7507
+event=step epoch=0 step=9 grad_norm=11.26 minutes=0.6359 loss=0.5275 margin=0.4568 accuracy=0.75 chosen_reward=-0.39 rejected_reward=-0.8468
+event=step epoch=0 step=10 grad_norm=15.12 minutes=0.6648 loss=0.6061 margin=0.6911 accuracy=0.875 chosen_reward=-0.5745 rejected_reward=-1.266
+event=step epoch=0 step=11 grad_norm=11.95 minutes=0.6897 loss=0.5264 margin=0.8156 accuracy=0.75 chosen_reward=-0.6811 rejected_reward=-1.497
+event=step epoch=0 step=12 grad_norm=11.95 minutes=0.716 loss=0.4031 margin=1.29 accuracy=0.875 chosen_reward=-0.9176 rejected_reward=-2.207
+event=step epoch=0 step=13 grad_norm=9.054 minutes=0.745 loss=0.3768 margin=1.481 accuracy=0.75 chosen_reward=-0.9311 rejected_reward=-2.412
+event=step epoch=0 step=14 grad_norm=7.603 minutes=0.7703 loss=0.4802 margin=0.9146 accuracy=0.875 chosen_reward=-0.3622 rejected_reward=-1.277
+event=step epoch=0 step=15 grad_norm=8.278 minutes=0.7942 loss=0.4242 margin=0.9509 accuracy=0.875 chosen_reward=-0.6517 rejected_reward=-1.603
+event=step epoch=0 step=16 grad_norm=13.29 minutes=0.82 loss=0.7739 margin=0.5908 accuracy=0.75 chosen_reward=-0.5947 rejected_reward=-1.186
+event=step epoch=0 step=17 grad_norm=10.19 minutes=0.8467 loss=0.3216 margin=1.75 accuracy=0.875 chosen_reward=-0.9406 rejected_reward=-2.69
+event=step epoch=0 step=18 grad_norm=11.89 minutes=0.8704 loss=0.5189 margin=0.7578 accuracy=0.75 chosen_reward=-1.435 rejected_reward=-2.193
+event=step epoch=0 step=19 grad_norm=9 minutes=0.8961 loss=0.2998 margin=1.572 accuracy=0.75 chosen_reward=-1.108 rejected_reward=-2.68
+event=step epoch=0 step=20 grad_norm=7.717 minutes=0.9226 loss=0.2722 margin=1.925 accuracy=0.875 chosen_reward=-1.367 rejected_reward=-3.292
+event=step epoch=0 step=21 grad_norm=8.896 minutes=0.949 loss=0.2709 margin=1.675 accuracy=0.875 chosen_reward=-1.245 rejected_reward=-2.92
+event=step epoch=0 step=22 grad_norm=18.41 minutes=0.9743 loss=0.8923 margin=0.106 accuracy=0.375 chosen_reward=-1.496 rejected_reward=-1.602
+event=step epoch=0 step=23 grad_norm=13.21 minutes=0.9992 loss=0.4049 margin=1.557 accuracy=0.875 chosen_reward=-1.279 rejected_reward=-2.836
+event=step epoch=0 step=24 grad_norm=14.16 minutes=1.024 loss=0.7785 margin=0.2375 accuracy=0.5 chosen_reward=-1.513 rejected_reward=-1.751
+event=step epoch=0 step=25 grad_norm=11.28 minutes=1.049 loss=0.2726 margin=1.967 accuracy=0.875 chosen_reward=-1.49 rejected_reward=-3.457
+event=step epoch=0 step=26 grad_norm=10.5 minutes=1.068 loss=0.3504 margin=1.07 accuracy=0.8333 chosen_reward=-1.313 rejected_reward=-2.384
+event=step epoch=1 step=27 grad_norm=6.354 minutes=1.093 loss=0.2187 margin=1.947 accuracy=1 chosen_reward=-1.318 rejected_reward=-3.266
+event=step epoch=1 step=28 grad_norm=5.335 minutes=1.119 loss=0.1555 margin=2.79 accuracy=1 chosen_reward=-0.8397 rejected_reward=-3.63
+event=step epoch=1 step=29 grad_norm=9.602 minutes=1.144 loss=0.1784 margin=4.174 accuracy=1 chosen_reward=-1.32 rejected_reward=-5.494
+event=step epoch=1 step=30 grad_norm=2.586 minutes=1.168 loss=0.06578 margin=3.416 accuracy=1 chosen_reward=-1.398 rejected_reward=-4.814
+event=step epoch=1 step=31 grad_norm=5.218 minutes=1.194 loss=0.1103 margin=2.872 accuracy=1 chosen_reward=-1.301 rejected_reward=-4.173
+event=step epoch=1 step=32 grad_norm=3.508 minutes=1.22 loss=0.08902 margin=3.571 accuracy=1 chosen_reward=-1.124 rejected_reward=-4.695
+event=step epoch=1 step=33 grad_norm=1.528 minutes=1.251 loss=0.02501 margin=4.986 accuracy=1 chosen_reward=-1.399 rejected_reward=-6.385
+event=step epoch=1 step=34 grad_norm=10.5 minutes=1.276 loss=0.2511 margin=2.698 accuracy=0.75 chosen_reward=-2.161 rejected_reward=-4.859
+event=step epoch=1 step=35 grad_norm=18.65 minutes=1.301 loss=0.57 margin=2.025 accuracy=0.75 chosen_reward=-1.662 rejected_reward=-3.687
+event=step epoch=1 step=36 grad_norm=3.503 minutes=1.325 loss=0.1118 margin=4.245 accuracy=1 chosen_reward=-0.819 rejected_reward=-5.064
+event=step epoch=1 step=37 grad_norm=6.893 minutes=1.351 loss=0.1341 margin=3.907 accuracy=1 chosen_reward=-3.042 rejected_reward=-6.95
+event=step epoch=1 step=38 grad_norm=5.218 minutes=1.379 loss=0.1057 margin=3.797 accuracy=1 chosen_reward=-1.993 rejected_reward=-5.79
+event=step epoch=1 step=39 grad_norm=7.833 minutes=1.405 loss=0.1123 margin=3.537 accuracy=1 chosen_reward=-1.698 rejected_reward=-5.235
+event=step epoch=1 step=40 grad_norm=10.22 minutes=1.431 loss=0.1567 margin=4.143 accuracy=0.875 chosen_reward=-3.286 rejected_reward=-7.429
+event=step epoch=1 step=41 grad_norm=13.83 minutes=1.455 loss=0.08305 margin=3.831 accuracy=1 chosen_reward=-3.237 rejected_reward=-7.068
+event=step epoch=1 step=42 grad_norm=0.4184 minutes=1.483 loss=0.003612 margin=7.178 accuracy=1 chosen_reward=-2.41 rejected_reward=-9.588
+event=step epoch=1 step=43 grad_norm=6.526 minutes=1.509 loss=0.06822 margin=4.497 accuracy=1 chosen_reward=-2.855 rejected_reward=-7.353
+event=step epoch=1 step=44 grad_norm=19.92 minutes=1.536 loss=0.2125 margin=3.976 accuracy=0.875 chosen_reward=-3.15 rejected_reward=-7.126
+event=step epoch=1 step=45 grad_norm=6.297 minutes=1.561 loss=0.07847 margin=4.839 accuracy=1 chosen_reward=-2.502 rejected_reward=-7.341
+event=step epoch=1 step=46 grad_norm=51.27 minutes=1.59 loss=0.8456 margin=3.709 accuracy=0.875 chosen_reward=-3.449 rejected_reward=-7.158
+event=step epoch=1 step=47 grad_norm=2.261 minutes=1.616 loss=0.03929 margin=4.59 accuracy=1 chosen_reward=-2.395 rejected_reward=-6.985
+event=step epoch=1 step=48 grad_norm=9.17 minutes=1.641 loss=0.1592 margin=4.559 accuracy=0.875 chosen_reward=-2.781 rejected_reward=-7.34
+event=step epoch=1 step=49 grad_norm=5.946 minutes=1.666 loss=0.09903 margin=3.876 accuracy=1 chosen_reward=-3.203 rejected_reward=-7.078
+event=step epoch=1 step=50 grad_norm=6.026 minutes=1.699 loss=0.1002 margin=5.455 accuracy=1 chosen_reward=-3.384 rejected_reward=-8.839
+event=step epoch=1 step=51 grad_norm=2.102 minutes=1.723 loss=0.02817 margin=4.896 accuracy=1 chosen_reward=-2.257 rejected_reward=-7.154
+event=step epoch=1 step=52 grad_norm=3.697 minutes=1.741 loss=0.05251 margin=3.371 accuracy=1 chosen_reward=-2.187 rejected_reward=-5.558
+event=done steps=52 minutes=1.745
+>>> dpo_r2 finished: 2 min, exit=0
+event=data n_groups=424 n_zero_var=273 zero_var_frac=0.6439 n_completions_used=1208 n_completions_total=3392 mean_train_reward=0.2087
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 10540.08it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 898.99it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 971.38it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1376.11it/s]
+event=step epoch=0 step=1 grad_norm=0.7135 minutes=0.1728 kl=0.1442 clip_frac=0.001451 mean_w=0.9877 trunc_frac=0.01125 mean_rho=0.9996 total_loss=0.09046 pg_loss=0.08757
+[W1210 13:29:16.311403044 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3051356160 bytes (free: 59047936, total: 50928943104).
+event=step epoch=0 step=2 grad_norm=8.63e+07 minutes=0.2334 kl=3.03e+07 clip_frac=0.01405 mean_w=0.9775 trunc_frac=0.01345 mean_rho=1 total_loss=6.061e+05 pg_loss=-0.09889
+event=step epoch=0 step=3 grad_norm=7.639e+06 minutes=0.2834 kl=3.689e+06 clip_frac=0.0239 mean_w=0.9635 trunc_frac=0.01942 mean_rho=1.034 total_loss=7.378e+04 pg_loss=0.147
+event=step epoch=0 step=4 grad_norm=2.173e+05 minutes=0.3347 kl=1.213e+05 clip_frac=0.01837 mean_w=0.9783 trunc_frac=0.01611 mean_rho=1.419 total_loss=2425 pg_loss=0.06278
+event=step epoch=0 step=5 grad_norm=90.66 minutes=0.383 kl=38.8 clip_frac=0.0372 mean_w=0.9802 trunc_frac=0.01538 mean_rho=1.136 total_loss=0.7277 pg_loss=-0.04825
+[W1210 13:29:30.727547676 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4011851776 bytes (free: 1707409408, total: 50928943104).
+event=step epoch=0 step=6 grad_norm=62.19 minutes=0.4422 kl=24.93 clip_frac=0.02334 mean_w=0.9743 trunc_frac=0.01787 mean_rho=319.8 total_loss=0.7165 pg_loss=0.2179
+event=step epoch=0 step=7 grad_norm=1369 minutes=0.4971 kl=894.9 clip_frac=0.03083 mean_w=0.9756 trunc_frac=0.01785 mean_rho=251.5 total_loss=17.99 pg_loss=0.09398
+event=step epoch=0 step=8 grad_norm=232.7 minutes=0.5509 kl=153.8 clip_frac=0.04526 mean_w=0.9877 trunc_frac=0.01799 mean_rho=1631 total_loss=3.173 pg_loss=0.09732
+event=step epoch=0 step=9 grad_norm=805.5 minutes=0.6028 kl=383.2 clip_frac=0.04126 mean_w=0.9637 trunc_frac=0.02407 mean_rho=4758 total_loss=7.891 pg_loss=0.2262
+event=step epoch=0 step=10 grad_norm=63.62 minutes=0.654 kl=44.69 clip_frac=0.05263 mean_w=0.9851 trunc_frac=0.01874 mean_rho=2.852e+04 total_loss=0.9227 pg_loss=0.02895
+[W1210 13:29:48.755443842 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4013948928 bytes (free: 184877056, total: 50928943104).
+event=step epoch=0 step=11 grad_norm=41.61 minutes=0.7121 kl=30.39 clip_frac=0.04935 mean_w=0.9792 trunc_frac=0.02041 mean_rho=2.32e+04 total_loss=0.7578 pg_loss=0.15
+event=step epoch=0 step=12 grad_norm=0.4125 minutes=0.7621 kl=0.1132 clip_frac=0.05749 mean_w=0.9896 trunc_frac=0.01208 mean_rho=1.45 total_loss=-0.07088 pg_loss=-0.07314
+event=step epoch=0 step=13 grad_norm=0.4267 minutes=0.8205 kl=0.1491 clip_frac=0.04739 mean_w=0.9869 trunc_frac=0.01007 mean_rho=7331 total_loss=0.1497 pg_loss=0.1468
+event=step epoch=0 step=14 grad_norm=0.4959 minutes=0.8722 kl=0.07304 clip_frac=0.05019 mean_w=0.9846 trunc_frac=0.01088 mean_rho=1.02 total_loss=0.06557 pg_loss=0.06411
+event=step epoch=0 step=15 grad_norm=0.605 minutes=0.9218 kl=0.03272 clip_frac=0.0607 mean_w=0.9937 trunc_frac=0.01283 mean_rho=1.013 total_loss=0.04716 pg_loss=0.0465
+event=step epoch=0 step=16 grad_norm=1.034 minutes=0.9772 kl=0.02696 clip_frac=0.06899 mean_w=0.9852 trunc_frac=0.007826 mean_rho=1.128 total_loss=0.1529 pg_loss=0.1524
+[W1210 13:30:07.547008208 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4051697664 bytes (free: 3208970240, total: 50928943104).
+event=step epoch=0 step=17 grad_norm=1.092 minutes=1.036 kl=0.3269 clip_frac=0.05362 mean_w=0.9685 trunc_frac=0.01474 mean_rho=5.341e+05 total_loss=0.1396 pg_loss=0.133
+event=step epoch=0 step=18 grad_norm=0.6337 minutes=1.085 kl=0.319 clip_frac=0.0629 mean_w=0.976 trunc_frac=0.01701 mean_rho=168 total_loss=0.1119 pg_loss=0.1055
+event=step epoch=0 step=19 grad_norm=0.6291 minutes=1.14 kl=0.3263 clip_frac=0.04532 mean_w=0.9566 trunc_frac=0.02022 mean_rho=3.364e+07 total_loss=0.259 pg_loss=0.2525
+event=step epoch=0 step=20 grad_norm=0.4267 minutes=1.196 kl=0.1993 clip_frac=0.05217 mean_w=0.9933 trunc_frac=0.01681 mean_rho=23.32 total_loss=0.1309 pg_loss=0.1269
+event=step epoch=0 step=21 grad_norm=0.4195 minutes=1.248 kl=0.04826 clip_frac=0.0572 mean_w=0.9899 trunc_frac=0.01593 mean_rho=3.253e+06 total_loss=0.09802 pg_loss=0.09706
+event=step epoch=0 step=22 grad_norm=0.3796 minutes=1.304 kl=0.0884 clip_frac=0.0494 mean_w=0.9747 trunc_frac=0.01696 mean_rho=1.805e+07 total_loss=0.3123 pg_loss=0.3106
+event=step epoch=0 step=23 grad_norm=0.6606 minutes=1.356 kl=0.226 clip_frac=0.04696 mean_w=0.9585 trunc_frac=0.01445 mean_rho=2.061e+07 total_loss=0.1642 pg_loss=0.1596
+event=step epoch=0 step=24 grad_norm=0.4598 minutes=1.413 kl=0.07048 clip_frac=0.05101 mean_w=0.9711 trunc_frac=0.01243 mean_rho=2.312e+08 total_loss=0.2897 pg_loss=0.2883
+event=step epoch=0 step=25 grad_norm=77.44 minutes=1.464 kl=8.709 clip_frac=0.04921 mean_w=0.9724 trunc_frac=0.01285 mean_rho=3.854e+05 total_loss=0.2957 pg_loss=0.1216
+event=step epoch=0 step=26 grad_norm=0.6179 minutes=1.522 kl=0.06074 clip_frac=0.05093 mean_w=0.98 trunc_frac=0.01857 mean_rho=6.027e+07 total_loss=0.185 pg_loss=0.1838
+event=step epoch=0 step=27 grad_norm=0.376 minutes=1.572 kl=0.0822 clip_frac=0.05684 mean_w=0.9641 trunc_frac=0.01585 mean_rho=1.266e+07 total_loss=0.0652 pg_loss=0.06355
+event=step epoch=0 step=28 grad_norm=0.657 minutes=1.627 kl=0.07636 clip_frac=0.05281 mean_w=0.9643 trunc_frac=0.01612 mean_rho=3.007e+06 total_loss=0.1753 pg_loss=0.1738
+event=step epoch=0 step=29 grad_norm=0.3353 minutes=1.675 kl=0.06712 clip_frac=0.06219 mean_w=0.9766 trunc_frac=0.02018 mean_rho=2.246e+07 total_loss=0.0583 pg_loss=0.05695
+event=step epoch=0 step=30 grad_norm=0.8072 minutes=1.729 kl=0.06475 clip_frac=0.05441 mean_w=0.9814 trunc_frac=0.01268 mean_rho=1.629e+08 total_loss=0.1723 pg_loss=0.1711
+event=step epoch=0 step=31 grad_norm=0.3851 minutes=1.782 kl=0.05329 clip_frac=0.06385 mean_w=0.9832 trunc_frac=0.01232 mean_rho=28.29 total_loss=-0.06354 pg_loss=-0.06461
+event=step epoch=0 step=32 grad_norm=0.4918 minutes=1.834 kl=0.143 clip_frac=0.04692 mean_w=0.971 trunc_frac=0.01364 mean_rho=4.133e+06 total_loss=0.05886 pg_loss=0.056
+event=step epoch=0 step=33 grad_norm=0.3881 minutes=1.888 kl=0.06066 clip_frac=0.05622 mean_w=0.9809 trunc_frac=0.01249 mean_rho=1.474 total_loss=0.06352 pg_loss=0.0623
+event=step epoch=0 step=34 grad_norm=0.3424 minutes=1.943 kl=0.02841 clip_frac=0.05257 mean_w=0.9985 trunc_frac=0.01328 mean_rho=1.025 total_loss=-0.1258 pg_loss=-0.1264
+event=step epoch=0 step=35 grad_norm=0.7989 minutes=1.993 kl=0.1317 clip_frac=0.05621 mean_w=0.9778 trunc_frac=0.02303 mean_rho=1.225e+07 total_loss=0.03568 pg_loss=0.03304
+event=step epoch=0 step=36 grad_norm=0.3554 minutes=2.052 kl=0.1337 clip_frac=0.04013 mean_w=0.9747 trunc_frac=0.01367 mean_rho=1.243e+08 total_loss=0.3509 pg_loss=0.3482
+event=step epoch=0 step=37 grad_norm=0.3687 minutes=2.108 kl=0.1961 clip_frac=0.03944 mean_w=0.9754 trunc_frac=0.01584 mean_rho=2.377e+08 total_loss=0.3053 pg_loss=0.3013
+event=step epoch=0 step=38 grad_norm=0.5552 minutes=2.15 kl=0.2656 clip_frac=0.03867 mean_w=0.9786 trunc_frac=0.02186 mean_rho=4.343e+07 total_loss=0.373 pg_loss=0.3677
+event=step epoch=1 step=39 grad_norm=0.4685 minutes=2.202 kl=0.2299 clip_frac=0.05317 mean_w=0.9681 trunc_frac=0.01979 mean_rho=2.829e+08 total_loss=0.283 pg_loss=0.2784

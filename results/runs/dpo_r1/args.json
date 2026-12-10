@@ -1,0 +1,24 @@
+{
+  "model": "/home/poonam/models/llama32-1b-hf",
+  "pairs": null,
+  "pairs_from_rollouts": [
+    "data/r0.jsonl"
+  ],
+  "out": "runs/dpo_r1",
+  "beta": 0.1,
+  "epochs": 2,
+  "lr": 3e-05,
+  "batch": 8,
+  "micro": 4,
+  "r": 16,
+  "alpha": 32,
+  "targets": "all-linear",
+  "qlora": false,
+  "backend": "bhaskera",
+  "grad_ckpt": false,
+  "init_adapter": null,
+  "ref": "base",
+  "max_minutes": 34.0,
+  "seed": 0,
+  "dry_run": false
+}

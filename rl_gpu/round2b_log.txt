@@ -1,0 +1,367 @@
+nohup: ignoring input
+event=data n_groups=424 n_zero_var=273 zero_var_frac=0.6439 n_completions_used=1208 n_completions_total=3392 mean_train_reward=0.2087
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 10273.95it/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 950.50it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1037.58it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1285.00it/s]
+event=step epoch=0 step=1 grad_norm=0.6614 minutes=0.1659 kl=0.1442 clip_frac=0.001451 mean_w=0.9877 trunc_frac=0.01125 mean_rho=0.9996 total_loss=0.08757 pg_loss=0.08757
+[W1210 13:31:33.827560011 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 3051356160 bytes (free: 59047936, total: 50928943104).
+event=step epoch=0 step=2 grad_norm=0.4407 minutes=0.2265 kl=4.91e+07 clip_frac=0.01494 mean_w=0.9775 trunc_frac=0.01345 mean_rho=0.9964 total_loss=-0.09896 pg_loss=-0.09896
+event=step epoch=0 step=3 grad_norm=0.4869 minutes=0.2765 kl=3.921e+07 clip_frac=0.03286 mean_w=0.9635 trunc_frac=0.01942 mean_rho=0.9934 total_loss=0.1457 pg_loss=0.1457
+event=step epoch=0 step=4 grad_norm=0.4856 minutes=0.3278 kl=2.054e+07 clip_frac=0.02965 mean_w=0.9783 trunc_frac=0.01611 mean_rho=1.001 total_loss=0.06024 pg_loss=0.06024
+event=step epoch=0 step=5 grad_norm=0.7333 minutes=0.376 kl=327.5 clip_frac=0.03671 mean_w=0.9802 trunc_frac=0.01538 mean_rho=1.005 total_loss=-0.05583 pg_loss=-0.05583
+[W1210 13:31:46.235889915 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4011851776 bytes (free: 1707409408, total: 50928943104).
+event=step epoch=0 step=6 grad_norm=0.3915 minutes=0.4352 kl=1.094e+06 clip_frac=0.03199 mean_w=0.9743 trunc_frac=0.01787 mean_rho=1.008 total_loss=0.2154 pg_loss=0.2154
+event=step epoch=0 step=7 grad_norm=0.5342 minutes=0.49 kl=3.041e+07 clip_frac=0.03181 mean_w=0.9756 trunc_frac=0.01785 mean_rho=1.006 total_loss=0.0874 pg_loss=0.0874
+event=step epoch=0 step=8 grad_norm=0.5763 minutes=0.5437 kl=4.085e+07 clip_frac=0.02968 mean_w=0.9877 trunc_frac=0.01799 mean_rho=1.004 total_loss=0.08627 pg_loss=0.08627
+event=step epoch=0 step=9 grad_norm=0.5467 minutes=0.5956 kl=1.878e+07 clip_frac=0.04533 mean_w=0.9637 trunc_frac=0.02407 mean_rho=1.004 total_loss=0.2157 pg_loss=0.2157
+event=step epoch=0 step=10 grad_norm=0.6713 minutes=0.6469 kl=2.503e+08 clip_frac=0.04705 mean_w=0.9851 trunc_frac=0.01874 mean_rho=0.9944 total_loss=0.01737 pg_loss=0.01737
+[W1210 13:32:04.254506405 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4013948928 bytes (free: 184877056, total: 50928943104).
+event=step epoch=0 step=11 grad_norm=0.4183 minutes=0.7049 kl=7.17e+07 clip_frac=0.04824 mean_w=0.9792 trunc_frac=0.02041 mean_rho=0.9966 total_loss=0.139 pg_loss=0.139
+event=step epoch=0 step=12 grad_norm=0.4842 minutes=0.7548 kl=5.349 clip_frac=0.03881 mean_w=0.9896 trunc_frac=0.01208 mean_rho=0.9955 total_loss=-0.08267 pg_loss=-0.08267
+event=step epoch=0 step=13 grad_norm=0.4552 minutes=0.8131 kl=1.903e+06 clip_frac=0.02903 mean_w=0.9869 trunc_frac=0.01007 mean_rho=0.9989 total_loss=0.1356 pg_loss=0.1356
+event=step epoch=0 step=14 grad_norm=0.5247 minutes=0.8645 kl=0.3768 clip_frac=0.03054 mean_w=0.9846 trunc_frac=0.01088 mean_rho=0.9959 total_loss=0.05091 pg_loss=0.05091
+event=step epoch=0 step=15 grad_norm=0.685 minutes=0.9141 kl=0.3196 clip_frac=0.02359 mean_w=0.9937 trunc_frac=0.01283 mean_rho=0.9963 total_loss=0.03284 pg_loss=0.03284
+event=step epoch=0 step=16 grad_norm=0.5265 minutes=0.9696 kl=0.2691 clip_frac=0.02638 mean_w=0.9852 trunc_frac=0.007826 mean_rho=0.9941 total_loss=0.1302 pg_loss=0.1302
+[W1210 13:32:23.021010598 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4051697664 bytes (free: 3208970240, total: 50928943104).
+event=step epoch=0 step=17 grad_norm=0.5126 minutes=1.028 kl=2.782e+06 clip_frac=0.037 mean_w=0.9685 trunc_frac=0.01474 mean_rho=1.002 total_loss=0.1006 pg_loss=0.1006
+event=step epoch=0 step=18 grad_norm=0.5213 minutes=1.078 kl=9382 clip_frac=0.04391 mean_w=0.976 trunc_frac=0.01701 mean_rho=1.016 total_loss=0.08934 pg_loss=0.08934
+event=step epoch=0 step=19 grad_norm=0.3768 minutes=1.133 kl=8.619e+07 clip_frac=0.04382 mean_w=0.9566 trunc_frac=0.02022 mean_rho=1.015 total_loss=0.2235 pg_loss=0.2235
+event=step epoch=0 step=20 grad_norm=0.4697 minutes=1.189 kl=421.6 clip_frac=0.03326 mean_w=0.9933 trunc_frac=0.01681 mean_rho=1 total_loss=0.1138 pg_loss=0.1138
+event=step epoch=0 step=21 grad_norm=0.6068 minutes=1.24 kl=2.423e+06 clip_frac=0.03186 mean_w=0.9899 trunc_frac=0.01593 mean_rho=0.999 total_loss=0.0854 pg_loss=0.0854
+event=step epoch=0 step=22 grad_norm=0.4618 minutes=1.296 kl=1.311e+07 clip_frac=0.0375 mean_w=0.9747 trunc_frac=0.01696 mean_rho=1.005 total_loss=0.293 pg_loss=0.293
+event=step epoch=0 step=23 grad_norm=0.4457 minutes=1.348 kl=1.436e+07 clip_frac=0.04335 mean_w=0.9585 trunc_frac=0.01445 mean_rho=1.008 total_loss=0.1461 pg_loss=0.1461
+event=step epoch=0 step=24 grad_norm=0.5115 minutes=1.405 kl=1.662e+08 clip_frac=0.04088 mean_w=0.9711 trunc_frac=0.01243 mean_rho=1 total_loss=0.2648 pg_loss=0.2648
+event=step epoch=0 step=25 grad_norm=0.4479 minutes=1.457 kl=5.342e+05 clip_frac=0.03966 mean_w=0.9724 trunc_frac=0.01285 mean_rho=1.002 total_loss=0.1059 pg_loss=0.1059
+event=step epoch=0 step=26 grad_norm=0.5781 minutes=1.515 kl=3.582e+07 clip_frac=0.04194 mean_w=0.98 trunc_frac=0.01857 mean_rho=0.997 total_loss=0.1694 pg_loss=0.1694
+event=step epoch=0 step=27 grad_norm=0.4962 minutes=1.565 kl=1.038e+07 clip_frac=0.04513 mean_w=0.9641 trunc_frac=0.01585 mean_rho=1.002 total_loss=0.04483 pg_loss=0.04483
+event=step epoch=0 step=28 grad_norm=0.4304 minutes=1.619 kl=2.881e+06 clip_frac=0.04355 mean_w=0.9643 trunc_frac=0.01612 mean_rho=0.9952 total_loss=0.1457 pg_loss=0.1457
+event=step epoch=0 step=29 grad_norm=0.5529 minutes=1.667 kl=2.138e+07 clip_frac=0.05931 mean_w=0.9766 trunc_frac=0.02018 mean_rho=1.012 total_loss=0.04389 pg_loss=0.04389
+event=step epoch=0 step=30 grad_norm=0.4386 minutes=1.722 kl=1.5e+08 clip_frac=0.03104 mean_w=0.9814 trunc_frac=0.01268 mean_rho=0.9977 total_loss=0.1523 pg_loss=0.1523
+event=step epoch=0 step=31 grad_norm=0.4579 minutes=1.775 kl=74.87 clip_frac=0.02856 mean_w=0.9832 trunc_frac=0.01232 mean_rho=0.9961 total_loss=-0.07809 pg_loss=-0.07809
+event=step epoch=0 step=32 grad_norm=0.4535 minutes=1.826 kl=4.642e+06 clip_frac=0.04093 mean_w=0.971 trunc_frac=0.01364 mean_rho=1.002 total_loss=0.04188 pg_loss=0.04188
+event=step epoch=0 step=33 grad_norm=0.4358 minutes=1.881 kl=8.725 clip_frac=0.03294 mean_w=0.9809 trunc_frac=0.01249 mean_rho=1.004 total_loss=0.0467 pg_loss=0.0467
+event=step epoch=0 step=34 grad_norm=0.4476 minutes=1.936 kl=0.2552 clip_frac=0.02905 mean_w=0.9985 trunc_frac=0.01328 mean_rho=1.001 total_loss=-0.1274 pg_loss=-0.1274
+event=step epoch=0 step=35 grad_norm=0.642 minutes=1.985 kl=1.109e+07 clip_frac=0.04957 mean_w=0.9778 trunc_frac=0.02303 mean_rho=1.012 total_loss=0.009103 pg_loss=0.009103
+event=step epoch=0 step=36 grad_norm=0.4334 minutes=2.044 kl=7.728e+07 clip_frac=0.03257 mean_w=0.9747 trunc_frac=0.01367 mean_rho=0.9997 total_loss=0.3386 pg_loss=0.3386
+event=step epoch=0 step=37 grad_norm=0.4523 minutes=2.1 kl=2.358e+08 clip_frac=0.04009 mean_w=0.9754 trunc_frac=0.01584 mean_rho=0.9994 total_loss=0.2927 pg_loss=0.2927
+event=step epoch=0 step=38 grad_norm=0.5933 minutes=2.143 kl=1.032e+08 clip_frac=0.03111 mean_w=0.9786 trunc_frac=0.02186 mean_rho=1 total_loss=0.3517 pg_loss=0.3517
+event=step epoch=1 step=39 grad_norm=0.5002 minutes=2.194 kl=3.195e+08 clip_frac=0.05523 mean_w=0.9681 trunc_frac=0.01979 mean_rho=0.9995 total_loss=0.2599 pg_loss=0.2599
+event=step epoch=1 step=40 grad_norm=0.3215 minutes=2.246 kl=72.33 clip_frac=0.05115 mean_w=0.9902 trunc_frac=0.01576 mean_rho=1.005 total_loss=0.01914 pg_loss=0.01914
+event=step epoch=1 step=41 grad_norm=0.306 minutes=2.3 kl=1.232e+06 clip_frac=0.04705 mean_w=0.9806 trunc_frac=0.01448 mean_rho=0.9908 total_loss=0.232 pg_loss=0.232
+event=step epoch=1 step=42 grad_norm=0.3903 minutes=2.354 kl=96.8 clip_frac=0.05222 mean_w=0.9785 trunc_frac=0.01458 mean_rho=0.991 total_loss=0.1244 pg_loss=0.1244
+event=step epoch=1 step=43 grad_norm=0.329 minutes=2.41 kl=6.946e+07 clip_frac=0.04062 mean_w=0.9622 trunc_frac=0.01578 mean_rho=1.003 total_loss=0.2478 pg_loss=0.2478
+event=step epoch=1 step=44 grad_norm=0.4322 minutes=2.467 kl=5.645e+07 clip_frac=0.05805 mean_w=0.97 trunc_frac=0.01771 mean_rho=0.9991 total_loss=0.1483 pg_loss=0.1483
+event=step epoch=1 step=45 grad_norm=0.4084 minutes=2.52 kl=4.582e+06 clip_frac=0.06013 mean_w=0.9786 trunc_frac=0.0179 mean_rho=0.9929 total_loss=0.2108 pg_loss=0.2108
+event=step epoch=1 step=46 grad_norm=0.4999 minutes=2.572 kl=1822 clip_frac=0.04378 mean_w=0.9802 trunc_frac=0.01066 mean_rho=1.001 total_loss=0.239 pg_loss=0.239
+event=step epoch=1 step=47 grad_norm=0.4129 minutes=2.624 kl=1.013e+08 clip_frac=0.07172 mean_w=0.9778 trunc_frac=0.01765 mean_rho=0.9902 total_loss=0.1055 pg_loss=0.1055
+event=step epoch=1 step=48 grad_norm=0.3126 minutes=2.687 kl=4.004e+06 clip_frac=0.06046 mean_w=0.9738 trunc_frac=0.01701 mean_rho=0.9993 total_loss=0.1956 pg_loss=0.1956
+event=step epoch=1 step=49 grad_norm=0.3741 minutes=2.746 kl=3.794e+05 clip_frac=0.04153 mean_w=0.985 trunc_frac=0.01384 mean_rho=1.001 total_loss=-0.04721 pg_loss=-0.04721
+event=step epoch=1 step=50 grad_norm=0.3443 minutes=2.803 kl=3.002e+08 clip_frac=0.06732 mean_w=0.9758 trunc_frac=0.01665 mean_rho=1.006 total_loss=-0.07388 pg_loss=-0.07388
+event=step epoch=1 step=51 grad_norm=0.3889 minutes=2.854 kl=0.1615 clip_frac=0.05641 mean_w=0.9898 trunc_frac=0.01001 mean_rho=0.9964 total_loss=0.02759 pg_loss=0.02759
+event=step epoch=1 step=52 grad_norm=0.3722 minutes=2.908 kl=7.075e+06 clip_frac=0.07789 mean_w=0.9671 trunc_frac=0.01584 mean_rho=0.9829 total_loss=0.1811 pg_loss=0.1811
+event=step epoch=1 step=53 grad_norm=0.2744 minutes=2.965 kl=1.549e+07 clip_frac=0.05223 mean_w=0.9774 trunc_frac=0.01594 mean_rho=0.9997 total_loss=0.1852 pg_loss=0.1852
+event=step epoch=1 step=54 grad_norm=0.4707 minutes=3.017 kl=8.138e+07 clip_frac=0.06978 mean_w=0.9735 trunc_frac=0.01969 mean_rho=0.9911 total_loss=0.07368 pg_loss=0.07368
+event=step epoch=1 step=55 grad_norm=0.3616 minutes=3.069 kl=1.883e+07 clip_frac=0.06569 mean_w=0.9751 trunc_frac=0.01895 mean_rho=0.9867 total_loss=0.146 pg_loss=0.146
+event=step epoch=1 step=56 grad_norm=0.3156 minutes=3.126 kl=3.193e+07 clip_frac=0.07437 mean_w=0.9759 trunc_frac=0.01482 mean_rho=0.9842 total_loss=0.07322 pg_loss=0.07322
+event=step epoch=1 step=57 grad_norm=0.4639 minutes=3.178 kl=8.921e+06 clip_frac=0.06445 mean_w=0.9851 trunc_frac=0.01271 mean_rho=0.9967 total_loss=0.01218 pg_loss=0.01218
+event=step epoch=1 step=58 grad_norm=0.4549 minutes=3.226 kl=3.638e+05 clip_frac=0.06002 mean_w=0.9837 trunc_frac=0.01721 mean_rho=0.9877 total_loss=0.01312 pg_loss=0.01312
+event=step epoch=1 step=59 grad_norm=0.405 minutes=3.279 kl=5.258e+07 clip_frac=0.07134 mean_w=0.9814 trunc_frac=0.02098 mean_rho=0.9856 total_loss=0.136 pg_loss=0.136
+event=step epoch=1 step=60 grad_norm=0.4036 minutes=3.331 kl=1.421e+08 clip_frac=0.06013 mean_w=0.9769 trunc_frac=0.01586 mean_rho=0.9884 total_loss=-0.004048 pg_loss=-0.004048
+event=step epoch=1 step=61 grad_norm=0.4661 minutes=3.381 kl=1.055e+07 clip_frac=0.06328 mean_w=0.9721 trunc_frac=0.01252 mean_rho=0.9901 total_loss=-0.02031 pg_loss=-0.02031
+event=step epoch=1 step=62 grad_norm=0.4225 minutes=3.435 kl=2.771e+08 clip_frac=0.05692 mean_w=0.9917 trunc_frac=0.01831 mean_rho=1.007 total_loss=0.04038 pg_loss=0.04038
+event=step epoch=1 step=63 grad_norm=0.3173 minutes=3.491 kl=0.2775 clip_frac=0.04324 mean_w=0.9836 trunc_frac=0.007207 mean_rho=0.9947 total_loss=0.08805 pg_loss=0.08805
+event=step epoch=1 step=64 grad_norm=0.4109 minutes=3.539 kl=7.309e+06 clip_frac=0.05708 mean_w=0.9792 trunc_frac=0.01549 mean_rho=1.013 total_loss=0.09208 pg_loss=0.09208
+event=step epoch=1 step=65 grad_norm=0.4998 minutes=3.589 kl=1.233e+08 clip_frac=0.08977 mean_w=0.9687 trunc_frac=0.02505 mean_rho=0.996 total_loss=0.05036 pg_loss=0.05036
+event=step epoch=1 step=66 grad_norm=0.3912 minutes=3.643 kl=0.795 clip_frac=0.03672 mean_w=0.9907 trunc_frac=0.01165 mean_rho=1.001 total_loss=0.05086 pg_loss=0.05086
+event=step epoch=1 step=67 grad_norm=0.3188 minutes=3.692 kl=3.253e+06 clip_frac=0.05046 mean_w=0.9831 trunc_frac=0.01373 mean_rho=0.9975 total_loss=0.05628 pg_loss=0.05628
+event=step epoch=1 step=68 grad_norm=0.3856 minutes=3.745 kl=3.104e+06 clip_frac=0.06248 mean_w=0.9782 trunc_frac=0.01717 mean_rho=0.9948 total_loss=0.1673 pg_loss=0.1673
+event=step epoch=1 step=69 grad_norm=0.4508 minutes=3.799 kl=3.751e+07 clip_frac=0.05717 mean_w=0.9648 trunc_frac=0.01613 mean_rho=1.004 total_loss=0.04898 pg_loss=0.04898
+event=step epoch=1 step=70 grad_norm=0.3413 minutes=3.855 kl=1.85 clip_frac=0.03983 mean_w=0.9795 trunc_frac=0.009215 mean_rho=0.995 total_loss=0.2545 pg_loss=0.2545
+event=step epoch=1 step=71 grad_norm=0.3735 minutes=3.909 kl=5.631e+06 clip_frac=0.05657 mean_w=0.977 trunc_frac=0.01632 mean_rho=1.003 total_loss=-0.06378 pg_loss=-0.06378
+event=step epoch=1 step=72 grad_norm=0.4108 minutes=3.961 kl=4126 clip_frac=0.05008 mean_w=0.9784 trunc_frac=0.01169 mean_rho=0.9972 total_loss=0.2516 pg_loss=0.2516
+event=step epoch=1 step=73 grad_norm=0.4282 minutes=4.011 kl=7.969e+07 clip_frac=0.06979 mean_w=0.9638 trunc_frac=0.01773 mean_rho=1.015 total_loss=0.07362 pg_loss=0.07362
+event=step epoch=1 step=74 grad_norm=0.3732 minutes=4.064 kl=1.829e+06 clip_frac=0.05406 mean_w=0.9761 trunc_frac=0.01737 mean_rho=1.001 total_loss=0.1448 pg_loss=0.1448
+event=step epoch=1 step=75 grad_norm=0.3996 minutes=4.116 kl=253.6 clip_frac=0.05809 mean_w=0.9793 trunc_frac=0.01402 mean_rho=1.005 total_loss=-0.05614 pg_loss=-0.05614
+event=step epoch=1 step=76 grad_norm=0.4814 minutes=4.154 kl=2.401e+06 clip_frac=0.05347 mean_w=0.9891 trunc_frac=0.01697 mean_rho=1.007 total_loss=-0.1337 pg_loss=-0.1337
+event=done steps=76 minutes=4.158
+>>> b2_r2 finished: 5 min, exit=0
+>>> dpo_r2: GGUF ready
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 10443.02it/s]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.06s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.06s/it]
+merged model saved to runs/b2_r2/merged
+INFO:hf-to-gguf:Loading model: merged
+INFO:hf-to-gguf:Model architecture: LlamaForCausalLM
+INFO:hf-to-gguf:gguf: indexing model part 'model.safetensors'
+INFO:gguf.gguf_writer:gguf: This GGUF file is for Little Endian only
+INFO:hf-to-gguf:Exporting model...
+INFO:hf-to-gguf:rope_freqs.weight,           torch.float32 --> F32, shape = {32}
+INFO:hf-to-gguf:token_embd.weight,           torch.bfloat16 --> F16, shape = {2048, 128256}
+INFO:hf-to-gguf:blk.0.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.0.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.0.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.0.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.0.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.0.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.0.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.0.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.0.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.1.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.1.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.1.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.1.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.1.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.1.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.1.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.1.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.1.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.10.attn_norm.weight,     torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.10.ffn_down.weight,      torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.10.ffn_gate.weight,      torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.10.ffn_up.weight,        torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.10.ffn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.10.attn_k.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.10.attn_output.weight,   torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.10.attn_q.weight,        torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.10.attn_v.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.11.attn_norm.weight,     torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.11.ffn_down.weight,      torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.11.ffn_gate.weight,      torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.11.ffn_up.weight,        torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.11.ffn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.11.attn_k.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.11.attn_output.weight,   torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.11.attn_q.weight,        torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.11.attn_v.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.12.attn_norm.weight,     torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.12.ffn_down.weight,      torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.12.ffn_gate.weight,      torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.12.ffn_up.weight,        torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.12.ffn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.12.attn_k.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.12.attn_output.weight,   torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.12.attn_q.weight,        torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.12.attn_v.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.13.attn_norm.weight,     torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.13.ffn_down.weight,      torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.13.ffn_gate.weight,      torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.13.ffn_up.weight,        torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.13.ffn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.13.attn_k.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.13.attn_output.weight,   torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.13.attn_q.weight,        torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.13.attn_v.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.14.attn_norm.weight,     torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.14.ffn_down.weight,      torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.14.ffn_gate.weight,      torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.14.ffn_up.weight,        torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.14.ffn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.14.attn_k.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.14.attn_output.weight,   torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.14.attn_q.weight,        torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.14.attn_v.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.15.attn_norm.weight,     torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.15.ffn_down.weight,      torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.15.ffn_gate.weight,      torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.15.ffn_up.weight,        torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.15.ffn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.15.attn_k.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.15.attn_output.weight,   torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.15.attn_q.weight,        torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.15.attn_v.weight,        torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.2.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.2.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.2.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.2.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.2.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.2.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.2.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.2.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.2.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.3.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.3.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.3.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.3.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.3.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.3.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.3.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.3.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.3.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.4.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.4.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.4.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.4.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.4.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.4.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.4.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.4.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.4.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.5.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.5.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.5.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.5.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.5.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.5.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.5.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.5.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.5.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.6.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.6.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.6.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.6.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.6.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.6.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.6.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.6.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.6.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.7.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.7.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.7.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.7.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.7.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.7.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.7.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.7.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.7.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.8.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.8.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.8.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.8.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.8.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.8.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.8.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.8.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.8.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.9.attn_norm.weight,      torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.9.ffn_down.weight,       torch.bfloat16 --> F16, shape = {8192, 2048}
+INFO:hf-to-gguf:blk.9.ffn_gate.weight,       torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.9.ffn_up.weight,         torch.bfloat16 --> F16, shape = {2048, 8192}
+INFO:hf-to-gguf:blk.9.ffn_norm.weight,       torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:blk.9.attn_k.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:blk.9.attn_output.weight,    torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.9.attn_q.weight,         torch.bfloat16 --> F16, shape = {2048, 2048}
+INFO:hf-to-gguf:blk.9.attn_v.weight,         torch.bfloat16 --> F16, shape = {2048, 512}
+INFO:hf-to-gguf:output_norm.weight,          torch.bfloat16 --> F32, shape = {2048}
+INFO:hf-to-gguf:Set meta model
+INFO:hf-to-gguf:Set model parameters
+INFO:hf-to-gguf:gguf: context length = 131072
+INFO:hf-to-gguf:gguf: embedding length = 2048
+INFO:hf-to-gguf:gguf: feed forward length = 8192
+INFO:hf-to-gguf:gguf: head count = 32
+INFO:hf-to-gguf:gguf: key-value head count = 8
+INFO:hf-to-gguf:gguf: rope scaling type = NONE
+INFO:hf-to-gguf:gguf: rope theta = 500000.0
+INFO:hf-to-gguf:gguf: rms norm epsilon = 1e-05
+INFO:hf-to-gguf:gguf: file type = 1
+INFO:hf-to-gguf:Set model quantization version
+INFO:hf-to-gguf:Set model tokenizer
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+WARNING:gguf.vocab:Unknown separator token '<|begin_of_text|>' in TemplateProcessing<pair>
+INFO:gguf.vocab:Adding 280147 merge(s).
+INFO:gguf.vocab:Setting special token type bos to 128000
+INFO:gguf.vocab:Setting special token type eos to 128009
+INFO:gguf.vocab:Setting special token type pad to 128004
+INFO:gguf.vocab:Setting add_bos_token to True
+INFO:gguf.vocab:Setting add_eos_token to False
+INFO:gguf.vocab:Setting add_sep_token to False
+INFO:gguf.vocab:Setting chat_template to {{- bos_token }}
+{%- if custom_tools is defined %}
+    {%- set tools = custom_tools %}
+{%- endif %}
+{%- if not tools_in_user_message is defined %}
+    {%- set tools_in_user_message = true %}
+{%- endif %}
+{%- if not date_string is defined %}
+    {%- if strftime_now is defined %}
+        {%- set date_string = strftime_now("%d %b %Y") %}
+    {%- else %}
+        {%- set date_string = "26 Jul 2024" %}
+    {%- endif %}
+{%- endif %}
+{%- if not tools is defined %}
+    {%- set tools = none %}
+{%- endif %}
+
+{#- This block extracts the system message, so we can slot it into the right place. #}
+{%- if messages[0]['role'] == 'system' %}
+    {%- set system_message = messages[0]['content']|trim %}
+    {%- set messages = messages[1:] %}
+{%- else %}
+    {%- set system_message = "" %}
+{%- endif %}
+
+{#- System message #}
+{{- "<|start_header_id|>system<|end_header_id|>\n\n" }}
+{%- if tools is not none %}
+    {{- "Environment: ipython\n" }}
+{%- endif %}
+{{- "Cutting Knowledge Date: December 2023\n" }}
+{{- "Today Date: " + date_string + "\n\n" }}
+{%- if tools is not none and not tools_in_user_message %}
+    {{- "You have access to the following functions. To call a function, please respond with JSON for a function call." }}
+    {{- 'Respond in the format {"name": function name, "parameters": dictionary of argument name and its value}.' }}
+    {{- "Do not use variables.\n\n" }}
+    {%- for t in tools %}
+        {{- t | tojson(indent=4) }}
+        {{- "\n\n" }}
+    {%- endfor %}
+{%- endif %}
+{{- system_message }}
+{{- "<|eot_id|>" }}
+
+{#- Custom tools are passed in a user message with some extra guidance #}
+{%- if tools_in_user_message and not tools is none %}
+    {#- Extract the first user message so we can plug it in here #}
+    {%- if messages | length != 0 %}
+        {%- set first_user_message = messages[0]['content']|trim %}
+        {%- set messages = messages[1:] %}
+    {%- else %}
+        {{- raise_exception("Cannot put tools in the first user message when there's no first user message!") }}
+{%- endif %}
+    {{- '<|start_header_id|>user<|end_header_id|>\n\n' -}}
+    {{- "Given the following functions, please respond with a JSON for a function call " }}
+    {{- "with its proper arguments that best answers the given prompt.\n\n" }}
+    {{- 'Respond in the format {"name": function name, "parameters": dictionary of argument name and its value}.' }}
+    {{- "Do not use variables.\n\n" }}
+    {%- for t in tools %}
+        {{- t | tojson(indent=4) }}
+        {{- "\n\n" }}
+    {%- endfor %}
+    {{- first_user_message + "<|eot_id|>"}}
+{%- endif %}
+
+{%- for message in messages %}
+    {%- if not (message.role == 'ipython' or message.role == 'tool' or 'tool_calls' in message) %}
+        {{- '<|start_header_id|>' + message['role'] + '<|end_header_id|>\n\n'+ message['content'] | trim + '<|eot_id|>' }}
+    {%- elif 'tool_calls' in message %}
+        {%- if not message.tool_calls|length == 1 %}
+            {{- raise_exception("This model only supports single tool-calls at once!") }}
+        {%- endif %}
+        {%- set tool_call = message.tool_calls[0].function %}
+        {{- '<|start_header_id|>assistant<|end_header_id|>\n\n' -}}
+        {{- '{"name": "' + tool_call.name + '", ' }}
+        {{- '"parameters": ' }}
+        {{- tool_call.arguments | tojson }}
+        {{- "}" }}
+        {{- "<|eot_id|>" }}
+    {%- elif message.role == "tool" or message.role == "ipython" %}
+        {{- "<|start_header_id|>ipython<|end_header_id|>\n\n" }}
+        {%- if message.content is mapping or message.content is iterable %}
+            {{- message.content | tojson }}
+        {%- else %}
+            {{- message.content }}
+        {%- endif %}
+        {{- "<|eot_id|>" }}
+    {%- endif %}
+{%- endfor %}
+{%- if add_generation_prompt %}
+    {{- '<|start_header_id|>assistant<|end_header_id|>\n\n' }}
+{%- endif %}
+
+INFO:gguf.vocab:Setting clean_spaces to True
+INFO:gguf.gguf_writer:Writing the following files:
+INFO:gguf.gguf_writer:runs/b2_r2/f16.gguf: n_tensors = 147, total_size = 2.5G
+Writing:   0%|          | 0.00/2.47G [00:00<?, ?byte/s]Writing:  21%|██▏       | 525M/2.47G [00:00<00:03, 621Mbyte/s]Writing:  24%|██▍       | 592M/2.47G [00:00<00:03, 585Mbyte/s]Writing:  26%|██▌       | 647M/2.47G [00:01<00:03, 574Mbyte/s]Writing:  29%|██▉       | 714M/2.47G [00:01<00:03, 582Mbyte/s]Writing:  32%|███▏      | 802M/2.47G [00:01<00:02, 576Mbyte/s]Writing:  35%|███▌      | 869M/2.47G [00:01<00:02, 579Mbyte/s]Writing:  39%|███▊      | 957M/2.47G [00:01<00:02, 576Mbyte/s]Writing:  42%|████▏     | 1.05G/2.47G [00:01<00:02, 571Mbyte/s]Writing:  45%|████▌     | 1.11G/2.47G [00:01<00:02, 576Mbyte/s]Writing:  49%|████▊     | 1.20G/2.47G [00:02<00:02, 573Mbyte/s]Writing:  52%|█████▏    | 1.29G/2.47G [00:02<00:02, 569Mbyte/s]Writing:  55%|█████▍    | 1.36G/2.47G [00:02<00:01, 576Mbyte/s]Writing:  58%|█████▊    | 1.44G/2.47G [00:02<00:01, 574Mbyte/s]Writing:  62%|██████▏   | 1.53G/2.47G [00:02<00:01, 570Mbyte/s]Writing:  65%|██████▍   | 1.60G/2.47G [00:02<00:01, 577Mbyte/s]Writing:  68%|██████▊   | 1.69G/2.47G [00:02<00:01, 575Mbyte/s]Writing:  72%|███████▏  | 1.78G/2.47G [00:03<00:01, 571Mbyte/s]Writing:  75%|███████▍  | 1.84G/2.47G [00:03<00:01, 577Mbyte/s]Writing:  78%|███████▊  | 1.93G/2.47G [00:03<00:00, 576Mbyte/s]Writing:  82%|████████▏ | 2.02G/2.47G [00:03<00:00, 572Mbyte/s]Writing:  84%|████████▍ | 2.09G/2.47G [00:03<00:00, 574Mbyte/s]Writing:  88%|████████▊ | 2.17G/2.47G [00:03<00:00, 565Mbyte/s]Writing:  92%|█████████▏| 2.26G/2.47G [00:03<00:00, 563Mbyte/s]Writing:  94%|█████████▍| 2.33G/2.47G [00:04<00:00, 563Mbyte/s]Writing:  98%|█████████▊| 2.42G/2.47G [00:04<00:00, 567Mbyte/s]Writing: 100%|██████████| 2.47G/2.47G [00:04<00:00, 575Mbyte/s]
+INFO:hf-to-gguf:Model successfully exported to runs/b2_r2/f16.gguf
+>>> b2_r2: GGUF ready

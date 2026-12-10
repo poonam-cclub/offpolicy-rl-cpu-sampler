@@ -1,0 +1,24 @@
+model:
+  name: /home/poonam/models/llama32-1b-hf
+  dtype: bfloat16
+  attn_impl: sdpa
+data:
+  name: local
+  train_path: data/sft_r0.jsonl
+  format: chatml
+  seq_len: 1024
+lora:
+  enabled: true
+  r: 16
+  alpha: 32
+  dropout: 0.05
+training:
+  lr: 1.0e-4
+  batch_size: 4
+  grad_accum: 2
+  max_steps: 27
+  distributed:
+    strategy: ddp
+checkpoint:
+  save_dir: ./runs/sft_r1/checkpoints
+  export_hf_dir: ./runs/sft_r1/hf_final

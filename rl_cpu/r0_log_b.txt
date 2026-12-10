@@ -1,0 +1,3 @@
+............................................................
+[check] GGUF tokenizer MATCHES HF ids (591 vs 591 tokens)
+[1/144] "T08-09"  rollouts/h=1491  decode tok/s=100.5  rss=1159MB

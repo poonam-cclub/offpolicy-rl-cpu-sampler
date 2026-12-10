@@ -1,0 +1,6 @@
+nohup: ignoring input
+>>> sft_r1: GGUF ready
+| model | tasks | n | pass@1 | pass@8 | pass@1 by tier (1/2/3/4) |
+|---|---|---|---|---|---|
+| eval_base | 40 | 16 | 0.123 | 0.273 | 0.01/0.48/0.00/0.00 |
+| eval_sft_r1 | 40 | 16 | 0.128 | 0.304 | 0.03/0.48/0.00/0.00 |

@@ -1,0 +1,92 @@
+nohup: ignoring input
+............................................................
+[check] GGUF tokenizer MATCHES HF ids (594 vs 594 tokens)
+[1/72] "T18-01"  rollouts/h=2124  decode tok/s=144.4  rss=1177MB
+[2/72] "T18-02"  rollouts/h=3540  decode tok/s=147.9  rss=1177MB
+[3/72] "T18-03"  rollouts/h=3727  decode tok/s=137.8  rss=1177MB
+[4/72] "T18-04"  rollouts/h=3972  decode tok/s=142.0  rss=1177MB
+[5/72] "T18-05"  rollouts/h=3333  decode tok/s=150.7  rss=1177MB
+[6/72] "T18-06"  rollouts/h=3700  decode tok/s=152.1  rss=1177MB
+[7/72] "T18-07"  rollouts/h=3934  decode tok/s=153.3  rss=1177MB
+[8/72] "T18-08"  rollouts/h=4180  decode tok/s=154.5  rss=1177MB
+[9/72] "T18-09"  rollouts/h=4126  decode tok/s=154.3  rss=1177MB
+[10/72] "T18-10"  rollouts/h=4318  decode tok/s=154.6  rss=1177MB
+[11/72] "T19-01"  rollouts/h=4408  decode tok/s=156.6  rss=1177MB
+[12/72] "T19-02"  rollouts/h=4358  decode tok/s=158.8  rss=1177MB
+[13/72] "T19-03"  rollouts/h=4314  decode tok/s=159.5  rss=1177MB
+[14/72] "T19-04"  rollouts/h=4437  decode tok/s=159.9  rss=1177MB
+[15/72] "T19-05"  rollouts/h=4457  decode tok/s=160.3  rss=1177MB
+[16/72] "T19-06"  rollouts/h=4439  decode tok/s=160.4  rss=1177MB
+[17/72] "T20-01"  rollouts/h=4482  decode tok/s=161.2  rss=1177MB
+[18/72] "T20-02"  rollouts/h=4473  decode tok/s=161.5  rss=1177MB
+[19/72] "T20-03"  rollouts/h=4511  decode tok/s=162.4  rss=1177MB
+[20/72] "T20-04"  rollouts/h=4556  decode tok/s=162.8  rss=1177MB
+[21/72] "T20-05"  rollouts/h=4507  decode tok/s=162.5  rss=1177MB
+[22/72] "T21-01"  rollouts/h=4423  decode tok/s=162.7  rss=1177MB
+[23/72] "T21-02"  rollouts/h=4358  decode tok/s=163.6  rss=1177MB
+[24/72] "T21-03"  rollouts/h=4356  decode tok/s=164.7  rss=1177MB
+[25/72] "T21-04"  rollouts/h=4326  decode tok/s=164.8  rss=1177MB
+[26/72] "T21-05"  rollouts/h=4318  decode tok/s=165.3  rss=1177MB
+[27/72] "T21-06"  rollouts/h=4241  decode tok/s=164.3  rss=1177MB
+[28/72] "T21-07"  rollouts/h=4195  decode tok/s=165.1  rss=1177MB
+[29/72] "T21-08"  rollouts/h=4082  decode tok/s=164.8  rss=1177MB
+[30/72] "T21-09"  rollouts/h=3984  decode tok/s=164.1  rss=1177MB
+[31/72] "T21-10"  rollouts/h=3963  decode tok/s=163.4  rss=1177MB
+[32/72] "T22-01"  rollouts/h=3875  decode tok/s=162.9  rss=1177MB
+[33/72] "T22-02"  rollouts/h=3850  decode tok/s=162.9  rss=1177MB
+[34/72] "T22-03"  rollouts/h=3859  decode tok/s=163.0  rss=1177MB
+[35/72] "T22-04"  rollouts/h=3810  decode tok/s=162.1  rss=1177MB
+[36/72] "T22-05"  rollouts/h=3741  decode tok/s=162.0  rss=1177MB
+[37/72] "T22-06"  rollouts/h=3715  decode tok/s=162.1  rss=1177MB
+[38/72] "T22-07"  rollouts/h=3669  decode tok/s=161.1  rss=1177MB
+[39/72] "T22-08"  rollouts/h=3667  decode tok/s=160.5  rss=1177MB
+[40/72] "T22-09"  rollouts/h=3666  decode tok/s=160.0  rss=1177MB
+[41/72] "T22-10"  rollouts/h=3665  decode tok/s=160.3  rss=1177MB
+[42/72] "T24-01"  rollouts/h=3614  decode tok/s=160.7  rss=1177MB
+[43/72] "T24-02"  rollouts/h=3565  decode tok/s=160.6  rss=1177MB
+[44/72] "T24-03"  rollouts/h=3510  decode tok/s=160.2  rss=1177MB
+[45/72] "T24-04"  rollouts/h=3461  decode tok/s=159.8  rss=1177MB
+[46/72] "T24-05"  rollouts/h=3423  decode tok/s=159.4  rss=1177MB
+[47/72] "T24-06"  rollouts/h=3385  decode tok/s=159.3  rss=1177MB
+[48/72] "T24-07"  rollouts/h=3333  decode tok/s=159.3  rss=1177MB
+[49/72] "T24-08"  rollouts/h=3297  decode tok/s=159.1  rss=1177MB
+[50/72] "T24-09"  rollouts/h=3291  decode tok/s=159.1  rss=1177MB
+[51/72] "T25-01"  rollouts/h=3267  decode tok/s=158.8  rss=1177MB
+[52/72] "T25-02"  rollouts/h=3268  decode tok/s=158.3  rss=1177MB
+[53/72] "T26-01"  rollouts/h=3261  decode tok/s=158.0  rss=1177MB
+[54/72] "T26-02"  rollouts/h=3280  decode tok/s=158.0  rss=1177MB
+[55/72] "T26-03"  rollouts/h=3296  decode tok/s=158.0  rss=1177MB
+[56/72] "T26-04"  rollouts/h=3297  decode tok/s=158.1  rss=1177MB
+[57/72] "T26-05"  rollouts/h=3275  decode tok/s=157.8  rss=1177MB
+[58/72] "T26-06"  rollouts/h=3255  decode tok/s=157.6  rss=1177MB
+[59/72] "T26-07"  rollouts/h=3274  decode tok/s=157.5  rss=1177MB
+[60/72] "T26-08"  rollouts/h=3265  decode tok/s=157.3  rss=1177MB
+[61/72] "T26-09"  rollouts/h=3271  decode tok/s=157.4  rss=1177MB
+[62/72] "T26-10"  rollouts/h=3294  decode tok/s=157.5  rss=1177MB
+[63/72] "T27-01"  rollouts/h=3318  decode tok/s=157.5  rss=1177MB
+[64/72] "T27-02"  rollouts/h=3318  decode tok/s=157.2  rss=1177MB
+[65/72] "T27-03"  rollouts/h=3318  decode tok/s=157.2  rss=1177MB
+[66/72] "T27-04"  rollouts/h=3313  decode tok/s=156.9  rss=1177MB
+[67/72] "T27-05"  rollouts/h=3326  decode tok/s=156.9  rss=1177MB
+[68/72] "T27-06"  rollouts/h=3323  decode tok/s=156.9  rss=1177MB
+[69/72] "T27-07"  rollouts/h=3331  decode tok/s=156.9  rss=1177MB
+[70/72] "T27-08"  rollouts/h=3336  decode tok/s=156.9  rss=1177MB
+[71/72] "T27-09"  rollouts/h=3335  decode tok/s=157.0  rss=1177MB
+[72/72] "T27-10"  rollouts/h=3313  decode tok/s=157.0  rss=1177MB
+{
+  "mode": "shared",
+  "model": "/home/poonam/models/llama32-1b-Q4_K_M.gguf",
+  "n_tasks": 72,
+  "G": 8,
+  "rollouts": 576,
+  "wall_s": 625.9584338979721,
+  "rollouts_per_hour": 3312.6800242745603,
+  "prefill_tokens_per_task": 36.05555555555556,
+  "prefill_tok_per_s": 529.3783253764784,
+  "decode_tok_per_s": 156.9580267731448,
+  "decode_tokens": 84977,
+  "prefix_reused_tasks": 71,
+  "peak_rss_mb": 1177.00390625,
+  "threads": 16,
+  "flash_attn": false
+}
